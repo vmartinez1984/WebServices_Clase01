@@ -1,2 +1,2 @@
-# WebServices_Clase01
+# Web services
 Datos para la clase
